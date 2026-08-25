@@ -1,3 +1,4 @@
+// StudySphere Main Application Component
 import React, { useState } from 'react';
 import { Header } from './components/Header';
 import { BottomNav, TabType } from './components/BottomNav';
