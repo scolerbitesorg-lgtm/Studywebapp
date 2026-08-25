@@ -1,0 +1,6 @@
+{
+  "name": "StudySphere",
+  "description": "Comprehensive student learning platform for competitive and academic exams featuring interactive mock tests, notes reader, PYQ bank, AI study tutor, quiz generator, bookmarks, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
